@@ -1,0 +1,1464 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Phone notifications when your AI coding agent finishes a task or needs your approval.">
+      
+      
+      
+        <link rel="canonical" href="https://cli-ping-dev.github.io/TARGETED_REMEDIATION/">
+      
+      
+        <link rel="prev" href="../PRIVACY/">
+      
+      
+        <link rel="next" href="../EXTERNAL_QUALIFICATION_REPORT/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Current remediation and limits - cli-ping</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#targeted-review-remediation-2026-12-11" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="cli-ping" class="md-header__button md-logo" aria-label="cli-ping" data-md-component="logo">
+      
+  <img src="../assets/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            cli-ping
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Current remediation and limits
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="teal"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="teal"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Yash19815/cli-ping" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Yash19815/cli-ping
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="cli-ping" class="md-nav__button md-logo" aria-label="cli-ping" data-md-component="logo">
+      
+  <img src="../assets/logo.svg" alt="logo">
+
+    </a>
+    cli-ping
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Yash19815/cli-ping" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Yash19815/cli-ping
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../DEMO/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Try it (demo)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CONFIGURATION/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../AGENT_COMPATIBILITY/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agent compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../INTEGRATIONS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Custom integrations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PRIVACY/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Privacy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quality and security
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Quality and security
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Current remediation and limits
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Current remediation and limits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#final-owner-decision-and-acceptance-update" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Final owner decision and acceptance update
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Final owner decision and acceptance update">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#final-security-disposition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Final security disposition
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rr-01-release-rehearsal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RR-01 — release rehearsal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rr-02-owner-verified-current-security-inventory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RR-02 — owner-verified current security inventory
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rr-03-and-rr-04-compatibility-evidence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RR-03 and RR-04 — compatibility evidence
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rr-05-restricted-managed-deployment-approval-pending" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RR-05 — restricted managed deployment; approval pending
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Verification
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#real-docker-rollback-follow-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Real Docker rollback follow-up
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../EXTERNAL_QUALIFICATION_REPORT/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    External qualification
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../SECURITY_REPORT/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security report
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PERFORMANCE_REPORT/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Performance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FINAL_VALIDATION_REPORT/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final validation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Maintainers
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Maintainers
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../RELEASE_CHECKLIST/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Release checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MAINTAINER_SETUP/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Maintainer setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../AUDIT_REMEDIATION/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audit remediation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../REQUALIFICATION_HANDOFF/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Requalification handoff
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#final-owner-decision-and-acceptance-update" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Final owner decision and acceptance update
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Final owner decision and acceptance update">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#final-security-disposition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Final security disposition
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rr-01-release-rehearsal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RR-01 — release rehearsal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rr-02-owner-verified-current-security-inventory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RR-02 — owner-verified current security inventory
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rr-03-and-rr-04-compatibility-evidence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RR-03 and RR-04 — compatibility evidence
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rr-05-restricted-managed-deployment-approval-pending" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RR-05 — restricted managed deployment; approval pending
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Verification
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#real-docker-rollback-follow-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Real Docker rollback follow-up
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="targeted-review-remediation-2026-12-11">Targeted review remediation — 2026-12-11<a class="headerlink" href="#targeted-review-remediation-2026-12-11" title="Permanent link">&para;</a></h1>
+<table>
+<thead>
+<tr>
+<th>Final recorded disposition</th>
+<th>Limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Owner approved restricted ntfy risk, December 11, 2026</td>
+<td>Vulnerabilities remain unpatched; every restriction still applies</td>
+</tr>
+<tr>
+<td>Managed Docker</td>
+<td>Loopback-only; no LAN/public exposure, forwarding, proxies or tunnels</td>
+</tr>
+<tr>
+<td>Release</td>
+<td>2.0.0 published through OIDC; integrity and provenance recorded</td>
+</tr>
+<tr>
+<td>Evidence</td>
+<td>Owner observations and implementation-side checks are explicitly attributed</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Read the final owner decision first.</strong> Pending-approval wording in the earlier RR sections is retained as history, not the current recorded decision.</p>
+<h2 id="final-owner-decision-and-acceptance-update">Final owner decision and acceptance update<a class="headerlink" href="#final-owner-decision-and-acceptance-update" title="Permanent link">&para;</a></h2>
+<p>Recorded December 11, 2026.</p>
+<p>The repository owner explicitly stated:</p>
+<blockquote>
+<p>I explicitly approve the restricted managed ntfy deployment risk for cli-ping v2.0.0, subject to all documented security restrictions.</p>
+</blockquote>
+<p>This approval supersedes the historical pending-approval statements below. It does not remove any restriction or establish that the upstream vulnerabilities are patched.</p>
+<ul>
+<li>Managed Docker remains loopback-only.</li>
+<li>No LAN/public exposure, forwarding, proxies or tunnels.</li>
+<li>All documented authentication, trusted-client and outbound restrictions remain applicable.</li>
+<li>Existing installations are not automatically migrated.</li>
+<li>Upstream patch availability must be monitored.</li>
+<li>First real npm OIDC publication succeeded on December 11, 2026.</li>
+</ul>
+<h3 id="final-security-disposition">Final security disposition<a class="headerlink" href="#final-security-disposition" title="Permanent link">&para;</a></h3>
+<p>The owner authenticated against GitHub and retrieved the PR-specific CodeQL inventory.</p>
+<ul>
+<li>Alerts #1-#5: intentional network transmission to the configured endpoint, reviewed against the implementation and documented trust boundary.</li>
+<li>Alert #8: apparent false positive in an isolated, non-packaged OpenCode test fixture; the generated key is sanitized and serialized.</li>
+<li>Alerts #6, #7, #9, #10, #11 and #12: confirmed fixed.</li>
+<li>The six reviewed conversations were resolved with individual technical explanations. The underlying alerts remain open.</li>
+<li>OpenSSF Scorecard alerts #13-#17 concern branch protection, fuzzing, repository age, code review and the Best Practices badge. They remain open as improvement opportunities.</li>
+<li>No security alert was dismissed to obtain merge approval.</li>
+</ul>
+<p>Independent core acceptance: CONDITIONALLY READY at 821a95a.
+Landing integration: 49d43d3.
+Production candidate merged into main: 1447c0f.
+Main CI, Pages, CodeQL, Security scan and Scorecard workflows passed.
+The owner verified HTTP 200 from the deployed website.</p>
+<p>Release completion: final main CI passed at cae53fc. GitHub Actions run 48735041486 published 2.0.0 through trusted publishing. Registry integrity matched the verified tarball, SLSA v1 provenance metadata was present, and isolated Windows npx execution returned 2.0.0.</p>
+<p>The original remediation record follows unchanged for historical traceability.</p>
+<p>Base candidate: <code>47e6e4a928a36f628f46468fdd9970152feca7e4</code>. Scope: RR-01 through RR-05. Only <code>independent-review/CLAUDE_REQUALIFICATION_HANDOFF.md</code> was read from reviewer materials. Reviewer artifacts and social preview were not changed.</p>
+<h2 id="rr-01-release-rehearsal">RR-01 — release rehearsal<a class="headerlink" href="#rr-01-release-rehearsal" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Full explanation and supporting context</summary>
+<p>The NUL bytes were not Git record separators. On this Windows host <code>bash</code> resolves to <code>C:\windows\system32\bash.exe</code>. A minimal <code>bash -c</code> probe returned exit 1 and UTF-16LE text: <code>Access is denied</code>, <code>Bash/Service/CreateInstance/E_ACCESSDENIED</code>. Decoding those bytes as UTF-8 produced alternating NULs. The old rehearsal ignored Bash status and compared error text or empty output as tag SHAs. Empty output could falsely pass the deleted-tag check.</p>
+<p>Rehearsal now runs <code>git ls-remote</code> directly with argument arrays. It validates status, SHA/ref lines, duplicate refs and peeled-tag consistency. It prefers the annotated tag's peeled commit. Successful empty output alone means absent; unavailable remotes, signals, spawn errors and malformed output fail closed. Production workflow tag/main ancestry, tag revalidation, tarball identity and registry gates are preserved.</p>
+<p><code>npm pack</code> status is checked before JSON/path access. One validated entry supports the npm &lt;=11 array, npm 12 keyed object and single-entry forms. Error objects, multiple entries, unsafe filenames and missing integrity are rejected. Rehearsal additionally validates file inventory and sizes. Pack/install failures report the failed command instead of an undefined-path crash. All rehearsal/package-check npm calls use temporary caches, including the unreachable-registry control.</p>
+<p>The original script already assigned <code>process.exitCode = report.ok ? 0 : 1</code>; no source defect explaining the owner's later <code>$LASTEXITCODE = 0</code> was established. Shell state can be overwritten by subsequent commands. Parent-process verification is authoritative: the corrected full rehearsal returns 0, and a deliberately missing-package fixture returns 1 with <code>ok: false</code>. The regression suite checks that exit code directly, plus negative tag/status/pack controls. It does not use PowerShell's later session status as evidence.</p>
+</details>
+<h2 id="rr-02-owner-verified-current-security-inventory">RR-02 — owner-verified current security inventory<a class="headerlink" href="#rr-02-owner-verified-current-security-inventory" title="Permanent link">&para;</a></h2>
+<p>Owner supplied authenticated terminal observations on December 11, 2026:</p>
+<ul>
+<li>CodeQL: open 0, dismissed 0, fixed 0.</li>
+<li>Dependabot: open 0.</li>
+<li>Secret scanning #1: resolved, resolution <code>used_in_tests</code>.</li>
+<li>PR #6: open, draft, at the base candidate SHA above when queried.</li>
+</ul>
+<p>These are owner-verified observations, not independently repeated authenticated queries. A zero current inventory does not establish how historical CodeQL #1–#5, #8 or #9 were classified or resolved. No alerts were dismissed and no settings were changed.</p>
+<h2 id="rr-03-and-rr-04-compatibility-evidence">RR-03 and RR-04 — compatibility evidence<a class="headerlink" href="#rr-03-and-rr-04-compatibility-evidence" title="Permanent link">&para;</a></h2>
+<p>Owner-verified on the existing installation: Claude Code completion, Codex completion, Codex hook trust prompt, and physical iPhone delivery through public ntfy.sh. Actual permission-request delivery and self-hosted iPhone delivery remain unconfirmed.</p>
+<p>Implementation-side OpenCode qualification: 14/14 on each of 1.3.17, 1.19.6, 2.4.5 and 2.5.0; Windows only, local stub model. No new live agent runs were performed here. Gemini and Copilot are detected but lack live lifecycle qualification; Cursor, Qoder and Pi also remain unqualified live. Adapters and mock coverage are retained.</p>
+<p>OpenCode delivery is best effort and bounded by the HTTP delivery budget once the sender runs, plus process startup/scheduling time. The second process must escape before OpenCode kills its tree. Heavy scheduling delays can lose a notification before escape. This patch changes documentation, not sender design. Existing installations must rerun setup for previously implemented sender changes. Linux/macOS live OpenCode evidence remains absent.</p>
+<h2 id="rr-05-restricted-managed-deployment-approval-pending">RR-05 — restricted managed deployment; approval pending<a class="headerlink" href="#rr-05-restricted-managed-deployment-approval-pending" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Full explanation and supporting context</summary>
+<p>Official GitHub release metadata still identifies v2.38.4 as latest. Docker Hub <code>latest</code> still resolves to <code>sha256:921f9adcb8687d2e72904519b572f7dafdcba51fc37984d0df5466c88ec15559</code> (updated December 8). Its linux/amd64 manifest is <code>sha256:109bdc09ada118b9664f1c768b005501ba35a40d7989f26b51751ef5f16e542f</code>; linux/arm64 is <code>sha256:0299917e9bd5728fbffc2610d53b67159dc536a281509f94286ebbda32ed829d</code>. No newer patched official release/latest image was found, so the pin is unchanged and no replacement image scan was necessary.</p>
+<p>Owner's latest Trivy evidence reports eight UNKNOWN entries representing six unique CVEs per architecture, with no HIGH/CRITICAL results: CVE-2026-97044, -97047, -97048, -97049, -97050 and -97053. Affected Go 1.27.4 and x/net 0.63.0; reported fixes Go 1.27.5 and x/net 0.64.0. UNKNOWN does not establish low severity or exploitability.</p>
+<p>The wizard and low-level Docker builder previously defaulted to <code>0.0.0.0</code> with optional authentication. They now permit only <code>127.0.0.1</code>; explicit network binds fail before any Docker command. No LAN/public deployment option remains in managed setup. Authentication and iOS relay remain opt-in for local use. Tests cover public/private/wildcard binds, including authenticated requests, without touching Docker. Existing installations are not automatically migrated, and no existing container was changed. The live qualification harness now expects network-bind refusal; it was not rerun.</p>
+<p>Restrictions requiring owner approval:</p>
+<ul>
+<li>Keep the vulnerable managed image loopback-only. Do not expose it via port forwarding, reverse proxies, tunnels or LAN firewall openings.</li>
+<li>Local untrusted processes can still reach loopback. Use deny-anonymous authentication when local clients are not fully trusted; loopback is containment, not a patch.</li>
+<li>Outbound HTTP clients, relays, redirects and HTTPS proxies can encounter malicious responses. Leave relay disabled unless needed and reviewed; restrict outbound destinations and avoid untrusted proxy/relay configuration.</li>
+<li>Externally managed ntfy servers bypass these managed controls. Use a patched image or explicitly approve a restricted trusted-client deployment with deny-anonymous access, HTTPS, firewall allowlists and resource/request limits. Authentication alone does not fix parser/connection vulnerabilities. Public anonymous deployment remains unsupported while these CVEs are unresolved.</li>
+<li>Phones cannot directly access the computer's loopback URL. Use public ntfy.sh or a separately secured server for mobile delivery. Self-hosted iPhone delivery remains unverified.</li>
+</ul>
+<p>No residual risk is accepted by this patch. Owner must approve the restricted deployment risk or hold self-hosted deployment until upstream provides a patched image. First real npm OIDC publication remains an external acceptance item.</p>
+<p>Sources: <a href="https://api.github.com/repos/binwiederhier/ntfy/releases/latest">official release metadata</a>, <a href="https://hub.docker.com/v2/repositories/binwiederhier/ntfy/tags/latest">Docker Hub latest metadata</a>.</p>
+</details>
+<h2 id="verification">Verification<a class="headerlink" href="#verification" title="Permanent link">&para;</a></h2>
+<p>Targeted release/Docker tests: 38 passed. Final local gate on Windows, Node 26.2.0, npm 12.2.1:</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>node scripts/qualify/release-rehearsal.mjs</code></td>
+<td>24/24, <code>ok: true</code>; parent observed process status 0</td>
+</tr>
+<tr>
+<td>Induced missing-package rehearsal failure</td>
+<td>Regression parent observed status 1 and <code>ok: false</code></td>
+</tr>
+<tr>
+<td><code>npm test</code></td>
+<td>187 total, 185 passed, 2 expected skips, 0 failures; exit 0</td>
+</tr>
+<tr>
+<td><code>npm run coverage</code></td>
+<td>97.37% lines, 88.02% branches, 97.85% functions; exit 0</td>
+</tr>
+<tr>
+<td><code>npm run check:package</code></td>
+<td>26 files, 58.3 kB packed, 183.4 kB unpacked, zero dependencies; exit 0</td>
+</tr>
+<tr>
+<td><code>git diff --check</code></td>
+<td>exit 0</td>
+</tr>
+<tr>
+<td><code>node --check scripts/qualify/docker-live.mjs</code></td>
+<td>exit 0; no real Docker run</td>
+</tr>
+</tbody>
+</table>
+<p>Tests and package checks used isolated profiles/caches. No new runtime or development dependencies. No live agents, publication, settings changes or existing Docker operations occurred. Backup stash was retained. CI results for the pushed commit must be checked separately from this local gate.</p>
+<h2 id="real-docker-rollback-follow-up">Real Docker rollback follow-up<a class="headerlink" href="#real-docker-rollback-follow-up" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Full explanation and supporting context</summary>
+<p>The owner reported 32/33 on <code>e3f420f</code>: the old <code>192.0.2.7</code> failure trigger was rejected by the new loopback policy before Docker could park the original. The harness now keeps <code>127.0.0.1</code> and passes a run-specific nonexistent executable through Docker's <code>--entrypoint</code> option. Every Docker command still executes against the real daemon and pinned image; no command result or failure is mocked. Production code and exposure restrictions are unchanged.</p>
+<p>Fresh live run: December 11, 2026, 05:43:32–05:44:15 UTC; <code>desktop-linux</code>, <code>npipe:////./pipe/dockerDesktopLinuxEngine</code>, pinned ntfy 2.38.4, linux/amd64. All <strong>34/34</strong> emitted checks passed; harness exit 0 and <code>ok: true</code>. This host took the LAN-present branch, which emits two reachability checks instead of the single no-LAN check; no assertion was removed to meet a numeric target.</p>
+<p>Evidence for run <code>cli-ping-qual-84112ce6</code>:</p>
+<ul>
+<li>Original container <code>35a272fe4f884c8ab16da5b2dac8dd4b701b1a0387baf2eaf818581059facef1</code> was stopped and renamed to <code>cli-ping-qual-84112ce6-previous-1796967831529</code>. A live inspect immediately before replacement confirmed it was parked and stopped, with the original name vacant.</li>
+<li>Real <code>docker run</code> retained <code>127.0.0.1:24018:80</code> and failed with exit <strong>127</strong>: the OCI runtime could not execute <code>/cli-ping-qual-84112ce6-missing</code> because it does not exist. Docker created a distinct stopped replacement, <code>3a81261f63a83b48a69fc314f3cd444f7a988d3474ddd5922845d3a0377e544f</code>.</li>
+<li>Rollback removed that failed replacement, renamed the original back, and started the same original ID. Inspect of the failed replacement then reported it absent; no parked name remained.</li>
+<li>Recovery assertions require healthy HTTP 200 with <code>healthy: true</code>, successful authenticated polling with the original token, anonymous read/write HTTP 403, unknown-token HTTP 401, and all four cached message records byte-for-byte equal to their pre-failure JSON snapshot. These stronger assertions also cover failed-pull and failed-health recovery.</li>
+<li>Cleanup left no run-specific container or volume. All 18 inventory records for pre-existing containers, volumes, networks and contexts matched the baseline (baseline SHA-256 prefix <code>e0e2469ede464577</code>). Only disposable qualification resources were removed; existing resources were not mutated.</li>
+</ul>
+<p>Relevant targeted regression tests: 29 passed, 0 failed. Script syntax and <code>git diff --check</code> passed. No full regression gate, broad audit or live agent qualification was repeated for this harness-only change.</p>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../PRIVACY/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Privacy">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Privacy
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../EXTERNAL_QUALIFICATION_REPORT/" class="md-footer__link md-footer__link--next" aria-label="Next: External qualification">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                External qualification
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      MIT License · cli-ping contributors
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "toc.follow", "search.highlight", "search.suggest", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

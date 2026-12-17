@@ -1,0 +1,2588 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Phone notifications when your AI coding agent finishes a task or needs your approval.">
+      
+      
+      
+        <link rel="canonical" href="https://cli-ping-dev.github.io/EXTERNAL_QUALIFICATION_REPORT/">
+      
+      
+        <link rel="prev" href="../TARGETED_REMEDIATION/">
+      
+      
+        <link rel="next" href="../SECURITY_REPORT/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>External qualification - cli-ping</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#external-qualification-report-cli-ping-200" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="cli-ping" class="md-header__button md-logo" aria-label="cli-ping" data-md-component="logo">
+      
+  <img src="../assets/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            cli-ping
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              External qualification
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="teal"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="teal"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Yash19815/cli-ping" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Yash19815/cli-ping
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="cli-ping" class="md-nav__button md-logo" aria-label="cli-ping" data-md-component="logo">
+      
+  <img src="../assets/logo.svg" alt="logo">
+
+    </a>
+    cli-ping
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Yash19815/cli-ping" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Yash19815/cli-ping
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../DEMO/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Try it (demo)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CONFIGURATION/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../AGENT_COMPATIBILITY/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agent compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../INTEGRATIONS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Custom integrations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PRIVACY/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Privacy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quality and security
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Quality and security
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TARGETED_REMEDIATION/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Current remediation and limits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    External qualification
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    External qualification
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Environment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-isolation-of-the-real-profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Isolation of the real profile
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-phase-1-real-docker-qualification-ir-09-ir-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Phase 1: real Docker qualification (IR-09, IR-10)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-phase-2-live-agent-qualification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Phase 2: live agent qualification
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Phase 2: live agent qualification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-hook-stdout-and-exit-behaviour" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Hook stdout and exit behaviour
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-manual-live-tests-the-owner-must-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Manual live tests the owner must run
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-the-five-agents-that-are-not-installed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 The five agents that are not installed
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-phase-3-security-assessment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Phase 3: security assessment
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Phase 3: security assessment">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-scanners" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Scanners
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-findings-and-dispositions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Findings and dispositions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-settings-verified-read-only-gh-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 Settings verified read-only (gh api)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54-workflow-permissions-and-pinning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4 Workflow permissions and pinning
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-release-rehearsal-non-publishing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Release rehearsal (non-publishing)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-defect-found-from-the-owners-own-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Defect found from the owner's own run
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-measurements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Measurements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-remaining-blockers-and-owner-actions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Remaining blockers and owner actions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-owner-runbook-nothing-here-was-executed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Owner runbook (nothing here was executed)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Owner runbook (nothing here was executed)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#s-1-ntfy-image-cves-rechecked" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        S-1: ntfy image CVEs (rechecked)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#s-2-s-3-s-4-alerts-verified-against-source-none-dismissed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        S-2, S-3, S-4: alerts (verified against source; none dismissed)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#s-5-administrator-bypass-of-the-npm-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        S-5: administrator bypass of the npm environment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#s-6-protect-release-tags-no-deletion-no-move" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        S-6: protect release tags (no deletion, no move)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#s-7-require-ci-before-merging-to-main" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        S-7: require CI before merging to main
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#s-8-require-full-sha-pinning-for-actions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        S-8: require full-SHA pinning for actions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#npm-trusted-publisher" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        npm trusted publisher
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#s-9-move-your-ntfy-v2383-container-to-the-pinned-image-keeping-its-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        S-9: move your ntfy v2.38.3 container to the pinned image, keeping its data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#your-partly-modified-agent-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Your partly modified agent configuration
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../SECURITY_REPORT/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security report
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PERFORMANCE_REPORT/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Performance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FINAL_VALIDATION_REPORT/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final validation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Maintainers
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Maintainers
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../RELEASE_CHECKLIST/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Release checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MAINTAINER_SETUP/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Maintainer setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../AUDIT_REMEDIATION/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audit remediation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../REQUALIFICATION_HANDOFF/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Requalification handoff
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Environment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-isolation-of-the-real-profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Isolation of the real profile
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-phase-1-real-docker-qualification-ir-09-ir-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Phase 1: real Docker qualification (IR-09, IR-10)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-phase-2-live-agent-qualification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Phase 2: live agent qualification
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Phase 2: live agent qualification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-hook-stdout-and-exit-behaviour" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Hook stdout and exit behaviour
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-manual-live-tests-the-owner-must-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Manual live tests the owner must run
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-the-five-agents-that-are-not-installed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 The five agents that are not installed
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-phase-3-security-assessment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Phase 3: security assessment
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Phase 3: security assessment">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-scanners" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Scanners
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-findings-and-dispositions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Findings and dispositions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-settings-verified-read-only-gh-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 Settings verified read-only (gh api)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54-workflow-permissions-and-pinning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4 Workflow permissions and pinning
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-release-rehearsal-non-publishing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Release rehearsal (non-publishing)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-defect-found-from-the-owners-own-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Defect found from the owner's own run
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-measurements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Measurements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-remaining-blockers-and-owner-actions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Remaining blockers and owner actions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-owner-runbook-nothing-here-was-executed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Owner runbook (nothing here was executed)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Owner runbook (nothing here was executed)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#s-1-ntfy-image-cves-rechecked" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        S-1: ntfy image CVEs (rechecked)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#s-2-s-3-s-4-alerts-verified-against-source-none-dismissed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        S-2, S-3, S-4: alerts (verified against source; none dismissed)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#s-5-administrator-bypass-of-the-npm-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        S-5: administrator bypass of the npm environment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#s-6-protect-release-tags-no-deletion-no-move" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        S-6: protect release tags (no deletion, no move)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#s-7-require-ci-before-merging-to-main" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        S-7: require CI before merging to main
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#s-8-require-full-sha-pinning-for-actions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        S-8: require full-SHA pinning for actions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#npm-trusted-publisher" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        npm trusted publisher
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#s-9-move-your-ntfy-v2383-container-to-the-pinned-image-keeping-its-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        S-9: move your ntfy v2.38.3 container to the pinned image, keeping its data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#your-partly-modified-agent-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Your partly modified agent configuration
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="external-qualification-report-cli-ping-200">External qualification report: cli-ping 2.0.0<a class="headerlink" href="#external-qualification-report-cli-ping-200" title="Permanent link">&para;</a></h1>
+<table>
+<thead>
+<tr>
+<th>Evidence here</th>
+<th>Boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Real Docker and agent runs</td>
+<td>Apply to the recorded platform, versions and candidate</td>
+</tr>
+<tr>
+<td>Security checks and release rehearsal</td>
+<td>Retain commands, scan results and limitations</td>
+</tr>
+<tr>
+<td>Owner runbook</td>
+<td>Instructions are not evidence that those actions ran</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Historical report:</strong> later publication, owner acceptance and observations are recorded in <a href="../TARGETED_REMEDIATION/">targeted remediation</a>. Earlier pending/accepted-risk contradictions below are superseded by that final decision.</p>
+<details>
+<summary>Background, original context, and recorded status</summary>
+<p><strong>Real Docker follow-up, 2026-12-11:</strong> all emitted checks passed after replacing the obsolete non-loopback startup-failure trigger with a real missing-entrypoint Docker failure (exit 127). Parking, failed replacement cleanup, original identity, health, authentication and exact cached messages were verified; existing resource inventory was unchanged. See <a href="../TARGETED_REMEDIATION/#real-docker-rollback-follow-up">TARGETED_REMEDIATION.md</a> for the recorded run and targeted regressions.</p>
+<p><strong>Current correction, 2026-12-11:</strong> <a href="../TARGETED_REMEDIATION/">TARGETED_REMEDIATION.md</a> supersedes historical status below. Owner verified Claude/Codex completion, Codex trust and public ntfy.sh iPhone delivery. Other five integrations lack live lifecycle qualification; Gemini/Copilot detection is not lifecycle evidence. OpenCode's four Windows stub-model runs are implementation-side evidence; delivery remains best effort with a process-tree escape scheduling window. Managed Docker now permits loopback only. Owner has not accepted the ntfy residual risk. Historical statements below describing it as accepted or saying loopback was already the default were incorrect; the wizard and builder previously defaulted to LAN.</p>
+<p>This is implementation-side qualification by the developer session (Claude Code, one session, no subagents), run on 2026-12-09 and 2026-12-10. <strong>It is not independent acceptance.</strong> An independent requalification (Codex) is still required, after any accepted contributor changes are merged.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: left;"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Starting commit</td>
+<td style="text-align: left;"><code>df615b58fa1844c401b9b67b0f4093e3069c2337</code> (CI 23/23 green)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Last code commit</td>
+<td style="text-align: left;"><code>e32d494</code>; test-only fix <code>65ca638</code> (CI 24 pass, deploy skipped, 2026-12-11)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Branch / PR</td>
+<td style="text-align: left;"><code>feat/production-readiness</code>, draft PR #6 to <code>main</code> (not merged, no tag, nothing published)</td>
+</tr>
+</tbody>
+</table>
+</details>
+<h2 id="1-environment">1. Environment<a class="headerlink" href="#1-environment" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Item</th>
+<th style="text-align: left;">Version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">OS</td>
+<td style="text-align: left;">Windows 11 Pro 10.0.26300, x64</td>
+</tr>
+<tr>
+<td style="text-align: left;">Node.js / npm</td>
+<td style="text-align: left;">v26.2.0 / 12.2.1</td>
+</tr>
+<tr>
+<td style="text-align: left;">Docker</td>
+<td style="text-align: left;">Docker Desktop, client and server 29.10.1, API 1.57, linux/amd64, WSL2 kernel 6.18.33.2, context <code>desktop-linux</code> (<code>npipe:////./pipe/dockerDesktopLinuxEngine</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;">ntfy image</td>
+<td style="text-align: left;"><code>binwiederhier/ntfy:v2.38.4@sha256:921f9adcb8687d2e72904519b572f7dafdcba51fc37984d0df5466c88ec15559</code> (index digest; Alpine 3.25.0)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Trivy</td>
+<td style="text-align: left;">0.76.2, vulnerability DB v2 updated 2026-12-09 07:28 UTC</td>
+</tr>
+<tr>
+<td style="text-align: left;">Semgrep</td>
+<td style="text-align: left;">1.187.0, the CI image <code>semgrep/semgrep:1.187.0@sha256:0c8dfa7a…</code>, run locally in Docker</td>
+</tr>
+<tr>
+<td style="text-align: left;">OpenCode</td>
+<td style="text-align: left;"><code>opencode-ai</code> 1.3.17 (installed) and 1.19.6; <code>@opencode/cli</code> 2.4.5 and 2.5.0 (temporary npm prefixes)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Claude Code / Codex CLI</td>
+<td style="text-align: left;">2.1.340 / 0.172.0 installed; not executed (see §4)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-isolation-of-the-real-profile">2. Isolation of the real profile<a class="headerlink" href="#2-isolation-of-the-real-profile" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Full isolation setup and verification evidence</summary>
+<ul>
+<li>Every agent and CLI run used a temporary home. HOME, USERPROFILE, APPDATA, LOCALAPPDATA, all XDG directories, and PWD were set inside the temporary root, and the agent directory variables were removed. The harnesses refuse to start if any of these points outside the root.</li>
+<li>Before and after each run, SHA-256 hashes of 343 real configuration files were compared, without reading their contents. The files include the Claude, Codex, Gemini, Copilot, Cursor, Qoder, OpenCode and Pi configuration and hooks, <code>~/.cli-ping</code>, and <code>~/.docker</code>. Every comparison taken during qualification was unchanged.</li>
+<li>One comparison on 2026-12-10 did show changes, at 09:44:31. The owner had started an interactive <code>npm run start</code> and pressed Ctrl+C at the minimum-duration prompt. That run is the source of the Ctrl+C defect below (F-Q4), not a test leak. The baseline was retaken afterwards (344 files). The final runs left it unchanged.</li>
+<li>
+<p>Docker: before and after each run, an inventory was taken of all containers (id, name, image, status, start time, labels), volumes, networks and contexts. The inventories were identical every time. The owner's own <code>cli-ping-ntfy</code> container and <code>cli-ping-ntfy-cache</code> volume were never touched.</p>
+</li>
+<li>
+<p>2026-12-11 runs: the snapshot tool was called without its compare option, so it recorded hashes but compared nothing. Modification times were used instead: none of the 344 real files changed during these runs (03:30–04:30 UTC). <code>.claude/settings.json</code> and <code>.codex/config.toml</code> had last changed on 2026-12-10 at 06:31 and 09:29 UTC, when no test was running.</p>
+</li>
+</ul>
+</details>
+<h2 id="3-phase-1-real-docker-qualification-ir-09-ir-10">3. Phase 1: real Docker qualification (IR-09, IR-10)<a class="headerlink" href="#3-phase-1-real-docker-qualification-ir-09-ir-10" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Docker commands, checks, results, and limitations</summary>
+<p><strong>Status: LIVE PASS.</strong> The harness is <code>scripts/qualify/docker-live.mjs</code> and runs against the real engine with disposable, randomly named resources. Final run at <code>7bf9d05</code>: 33/33 checks passed, with 143 real Docker commands recorded (exit codes in the JSON report).</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Area</th>
+<th style="text-align: left;">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Engine</td>
+<td style="text-align: left;">The current context resolves to a local endpoint. <code>tcp://</code> and <code>ssh://</code> DOCKER_HOST values are classed remote. An unknown context is refused, never guessed. Setup refuses a remote engine.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Pinning</td>
+<td style="text-align: left;">With <code>DOCKER_HOST</code> pinned, a conflicting <code>DOCKER_CONTEXT=default</code> reaches the same engine ID. The unpinned counterfactual was recorded.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Image</td>
+<td style="text-align: left;">The pinned digest was pulled, not <code>latest</code>. <code>Config.Image</code> equals <code>NTFY_IMAGE</code>, and the image ID equals the digest (ntfy 2.38.4).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Install</td>
+<td style="text-align: left;">Labelled container, loopback-only binding, its own named volumes, and <code>/v1/health</code> reported healthy.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Access control</td>
+<td style="text-align: left;"><code>deny-all</code>: anonymous publish and subscribe return 403 and an unknown token returns 401. A user and a <code>tk_</code> token were created with the ntfy CLI.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Publish/subscribe</td>
+<td style="text-align: left;">cli-ping's transport published with the token, and a live NDJSON subscriber received the message.</td>
+</tr>
+<tr>
+<td style="text-align: left;">CLI end to end</td>
+<td style="text-align: left;">Setup sent its test push, <code>notify</code> delivered, detailed mode redacted a fake <code>ghp_</code> token before it reached the server, <code>--doctor</code> reported OK, and uninstall exited 0.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Persistence</td>
+<td style="text-align: left;">The token and cached messages survived both a restart and a replacement.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Replace / reuse</td>
+<td style="text-align: left;">A changed configuration replaced the container by staged swap. An identical configuration reused the running container.</td>
+</tr>
+<tr>
+<td style="text-align: left;">LAN</td>
+<td style="text-align: left;">An explicit <code>0.0.0.0</code> binding answered on the LAN address. After switching back to <code>127.0.0.1</code>, the LAN address was refused.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Rollback</td>
+<td style="text-align: left;">Each of three failures left the previous container running, healthy, holding the same messages, with nothing left over: a failed pull (bad digest), a container that cannot start (bind to 192.0.2.7), and a failed health check.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Identity</td>
+<td style="text-align: left;">A parked container that was renamed during the swap is not removed.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Foreign resources</td>
+<td style="text-align: left;">An unlabeled container, an unlabeled volume, and another installation's container are each refused, and are unchanged afterwards.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cleanup</td>
+<td style="text-align: left;">Nothing named for the run is left. The inventory of everything else is unchanged.</td>
+</tr>
+</tbody>
+</table>
+<p>Defects found in this phase, each with its root cause, fix and regression test:</p>
+<ul>
+<li><strong>F-Q1 Same-port replacement failed on Docker Desktop</strong> (<code>bda1873</code>).</li>
+<li>Cause: Docker Desktop frees a stopped container's host port 0.5–0.8 s after <code>docker stop</code> returns. That was measured in 4 of 4 variants, with and without a restart policy or traffic. The staged swap ran <code>docker run</code> about 100 ms after the stop, so every <code>0.0.0.0</code> → <code>127.0.0.1</code> replacement failed (6/6) and was rolled back.</li>
+<li>Fix: replacement and rollback wait, at most 10 s, until the port can be bound on both 127.0.0.1 and 0.0.0.0. Afterwards, 12/12 alternating real replacements succeeded.</li>
+<li>Tests: two in <code>test/docker.test.mjs</code>, covering the wait before <code>docker run</code> and the wait before rollback restarts the previous container.</li>
+<li><strong>F-Q2 Volumes did not follow the container name</strong> (<code>bda1873</code>). A container with a custom name mounted the default <code>cli-ping-ntfy-cache</code> and <code>-auth</code> volumes, so two installations could share data. Volumes are now <code>&lt;name&gt;-cache</code> and <code>&lt;name&gt;-auth</code>. The default name keeps the 1.x volume names.</li>
+<li><strong>F-Q3 Misleading refusal for 1.x resources</strong> (<code>bda1873</code>). cli-ping 1.x created its container and volume without labels, and 2.0 said they were "not created by cli-ping". The messages now explain this and give the removal commands. The CHANGELOG has an upgrade note.</li>
+</ul>
+</details>
+<h2 id="4-phase-2-live-agent-qualification">4. Phase 2: live agent qualification<a class="headerlink" href="#4-phase-2-live-agent-qualification" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Per-agent runs, events, versions, and evidence</summary>
+<p>Statuses use these terms:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Status</th>
+<th style="text-align: left;">Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">LIVE PASS / LIVE FAIL</td>
+<td style="text-align: left;">The real agent binary was run</td>
+</tr>
+<tr>
+<td style="text-align: left;">MOCK VERIFIED</td>
+<td style="text-align: left;">Simulated payloads in tests</td>
+</tr>
+<tr>
+<td style="text-align: left;">SOURCE VERIFIED</td>
+<td style="text-align: left;">Compared against published source or docs</td>
+</tr>
+<tr>
+<td style="text-align: left;">BLOCKED</td>
+<td style="text-align: left;">Could not be run here</td>
+</tr>
+</tbody>
+</table>
+<p>OpenCode was run with a local OpenAI-compatible stub model (SSE, zero tokens) and a local HTTP sink. That is real OpenCode execution with real plugin loading and events, but not an authenticated model.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Agent</th>
+<th style="text-align: left;">Version</th>
+<th style="text-align: left;">OS</th>
+<th style="text-align: left;">Status</th>
+<th style="text-align: left;">Done</th>
+<th style="text-align: left;">Input</th>
+<th style="text-align: left;">Dedup</th>
+<th style="text-align: left;">Privacy</th>
+<th style="text-align: left;">Uninstall</th>
+<th style="text-align: left;">Evidence</th>
+<th style="text-align: left;">Limitations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">OpenCode V2</td>
+<td style="text-align: left;">2.5.0</td>
+<td style="text-align: left;">Windows</td>
+<td style="text-align: left;">LIVE PASS (stub model)</td>
+<td style="text-align: left;">✓ once per turn, including a continued session</td>
+<td style="text-align: left;">✓ <code>permission.asked</code> (detail <code>shell</code>)</td>
+<td style="text-align: left;">✓ second turn delivered; short turn filtered</td>
+<td style="text-align: left;">✓ minimal by default; fake token never sent</td>
+<td style="text-align: left;">✓ plugin removed, other files untouched</td>
+<td style="text-align: left;"><code>scripts/qualify/opencode-live.mjs</code></td>
+<td style="text-align: left;">Windows only; see R-1 below</td>
+</tr>
+<tr>
+<td style="text-align: left;">OpenCode V2</td>
+<td style="text-align: left;">2.4.5</td>
+<td style="text-align: left;">Windows</td>
+<td style="text-align: left;">LIVE PASS (stub model)</td>
+<td style="text-align: left;">✓</td>
+<td style="text-align: left;">✓</td>
+<td style="text-align: left;">✓</td>
+<td style="text-align: left;">✓</td>
+<td style="text-align: left;">✓</td>
+<td style="text-align: left;">same</td>
+<td style="text-align: left;">same</td>
+</tr>
+<tr>
+<td style="text-align: left;">OpenCode V1</td>
+<td style="text-align: left;">1.19.6</td>
+<td style="text-align: left;">Windows</td>
+<td style="text-align: left;">LIVE PASS (stub model)</td>
+<td style="text-align: left;">✓</td>
+<td style="text-align: left;">✓ (detail <code>bash</code>)</td>
+<td style="text-align: left;">✓</td>
+<td style="text-align: left;">✓</td>
+<td style="text-align: left;">✓</td>
+<td style="text-align: left;">same</td>
+<td style="text-align: left;">same</td>
+</tr>
+<tr>
+<td style="text-align: left;">OpenCode V1</td>
+<td style="text-align: left;">1.3.17</td>
+<td style="text-align: left;">Windows</td>
+<td style="text-align: left;">LIVE PASS (stub model)</td>
+<td style="text-align: left;">✓</td>
+<td style="text-align: left;">✓</td>
+<td style="text-align: left;">✓</td>
+<td style="text-align: left;">✓</td>
+<td style="text-align: left;">✓</td>
+<td style="text-align: left;">same</td>
+<td style="text-align: left;">same; it loads the plugin, although the source-based minimum was 1.18.29</td>
+</tr>
+<tr>
+<td style="text-align: left;">Claude Code</td>
+<td style="text-align: left;">2.1.340 (installed)</td>
+<td style="text-align: left;">Windows</td>
+<td style="text-align: left;">MOCK + SOURCE VERIFIED; manual live test prepared</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">§4.2</td>
+<td style="text-align: left;">Not run: running it needs an authenticated second agent session</td>
+</tr>
+<tr>
+<td style="text-align: left;">Codex CLI</td>
+<td style="text-align: left;">0.172.0 (installed)</td>
+<td style="text-align: left;">Windows</td>
+<td style="text-align: left;">MOCK + SOURCE VERIFIED; manual live test prepared (IR-19)</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">§4.2</td>
+<td style="text-align: left;">Same; hook trust via <code>/hooks</code> needs a person</td>
+</tr>
+<tr>
+<td style="text-align: left;">Gemini CLI</td>
+<td style="text-align: left;">not installed</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">BLOCKED (MOCK + SOURCE VERIFIED)</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Install not authorised</td>
+</tr>
+<tr>
+<td style="text-align: left;">Copilot CLI</td>
+<td style="text-align: left;">not installed</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">BLOCKED (MOCK + SOURCE VERIFIED)</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Install not authorised; needs a GitHub Copilot login</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cursor CLI (Issue #3)</td>
+<td style="text-align: left;">not installed</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">BLOCKED (MOCK + SOURCE VERIFIED)</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Install not authorised; needs a Cursor login</td>
+</tr>
+<tr>
+<td style="text-align: left;">Qoder CLI</td>
+<td style="text-align: left;">not installed</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">BLOCKED (MOCK + SOURCE VERIFIED)</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Install not authorised</td>
+</tr>
+<tr>
+<td style="text-align: left;">Pi</td>
+<td style="text-align: left;">not installed</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">BLOCKED (MOCK + SOURCE VERIFIED)</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Install not authorised</td>
+</tr>
+</tbody>
+</table>
+<p>Final run on 2026-12-11 (code <code>e32d494</code>): <strong>14/14 checks on all four builds</strong>, with the 344 real configuration files hash-compared unchanged. In an earlier run at <code>737c8b1</code>, one 1.3.17 run scored 13/14: the endpoint-down turn took 34.7 s against a 30 s limit. Turns on that build ran 25 to 35 s with the endpoint up or down, so the limit was left unchanged and the build was run again (14/14).</p>
+<p><strong>Live agents verified: 1 of 8</strong> (OpenCode, across V1 and V2, with a stub model). Issue #1 stays open for the other seven.</p>
+<p>Per OpenCode build, the harness checked:
+- install, and idempotent reinstall (plugin bytes unchanged);
+- exactly one <em>Task finished</em> per turn, and a second turn in the same session (<code>--continue</code>);
+- an input alert on a real shell permission request;
+- the minimal privacy default, and redaction of a random fake token in detailed mode;
+- min-duration filtering, a failed turn, a slow endpoint (2 s), and the endpoint down (the turn still completes normally);
+- uninstall.</p>
+<p>Defects found and fixed (<code>dd91539</code>):</p>
+<ul>
+<li><strong>F-Q5 OpenCode V2 never sent Done or Start.</strong> Live 2.4.5 and 2.5.0 run a turn as <code>session.execution.started</code> … <code>succeeded|failed</code>. They never emitted <code>session.status</code> or <code>session.idle</code>, which the plugin relied on from source reading. As a result, <em>Task finished</em> and min-duration never worked on V2 (IR-04).</li>
+<li><strong>F-Q6 OpenCode V1 sent two alerts for a failed turn.</strong> 1.3.17 and 1.19.6 emit <code>session.error</code> followed by two <code>session.idle</code> events. Done is now suppressed until the session is busy again.</li>
+<li><strong>F-Q7 Empty input detail.</strong> The fields the plugin read (<code>title</code>, <code>message</code>) do not exist in either API. Detail is now the permission name (<code>bash</code> or <code>shell</code>), never the command.</li>
+</ul>
+<p><strong>R-1 fixed (<code>737c8b1</code>): notifications were lost when <code>opencode run</code> exited before a slow server answered.</strong> The first run at <code>7bf9d05</code> scored 12/13 on every build for this reason. Three separate causes, each reproduced on real binaries:</p>
+<ol>
+<li>The request was made inside the OpenCode process, which exits without awaiting plugins. Sends now go to a short-lived Node process.</li>
+<li>A payload piped to that process was lost: OpenCode's Bun runtime exits before the pipe is flushed (the child read 0 bytes on 1.3.17 and 2.5.0). The payload now travels in the <code>CLI_PING_PAYLOAD</code> environment variable.</li>
+<li>V2 <code>run</code> kills its process tree on exit, detached children included (probe on 2.5.0: a detached child died with the host; a child of an already exited parent lived on). The sender now re-spawns itself and exits (<code>--detach</code>).</li>
+</ol>
+<p>The new check requires the slow server (2 s) to answer <strong>after</strong> OpenCode has exited and the delivery to be recorded. A second new check requires that no sender process is left behind.</p>
+<p>CI at <code>737c8b1</code> then failed on four jobs and exposed a race that the live runs had not hit, fixed in <code>e32d494</code>:</p>
+<ul>
+<li>The sender claimed the turn timer when it ran. If the next turn had already started (a queued prompt, or a slow machine), that turn kept the old timer and its Done was dropped as a duplicate. The plugin now ends the turn when the event arrives.</li>
+<li>Two senders started at the same instant could both take the in-flight claim, sending twice. Claim age is now judged in both time directions, and an empty claim by file time.</li>
+</ul>
+<p>Both have deterministic tests that failed before the fix.</p>
+<p>Properties and limits:</p>
+<ul>
+<li>The payload is never on the command line. Other processes of the same user can read a process environment.</li>
+<li>The sender deliberately outlives OpenCode, for at most the delivery timeout (default 5 s, maximum 15 s). It is not a daemon.</li>
+<li>Start events stay in-process, so a turn's timer is written before its Done is sent.</li>
+<li>On V2 the sender must start and re-spawn before the tree is killed, about 300 ms after the event on this machine. A heavily loaded machine could still lose it.</li>
+<li>The plugin records the Node path used at setup. If that Node is gone, it sends in-process, with the old limitation. Existing installs must run setup again.</li>
+<li><strong>Live runs are Windows only.</strong> On Linux and macOS the same code is covered by tests with a Node host (CI), not by a live OpenCode. The tree-kill test runs on Windows only.</li>
+<li>A slow connection setup was tested with a delaying TCP proxy, not a remote HTTPS server.</li>
+</ul>
+<h3 id="41-hook-stdout-and-exit-behaviour">4.1 Hook stdout and exit behaviour<a class="headerlink" href="#41-hook-stdout-and-exit-behaviour" title="Permanent link">&para;</a></h3>
+<p>Covered for every adapter by MOCK tests: hooks print nothing to stdout and exit 0, including when the endpoint is down. For OpenCode, live runs confirmed that the turn completes normally (exit 0, under 30 s) with the endpoint down.</p>
+<h3 id="42-manual-live-tests-the-owner-must-run">4.2 Manual live tests the owner must run<a class="headerlink" href="#42-manual-live-tests-the-owner-must-run" title="Permanent link">&para;</a></h3>
+<p>All commands are PowerShell 7, from the repository root. The test runs in a <strong>child shell</strong>, so every environment change disappears when you type <code>exit</code>.</p>
+<p><strong>1. Record your real files (normal shell), then open the child shell:</strong></p>
+<div class="highlight"><pre><span></span><code><span class="k">function</span> <span class="nb">Get-RealHashes</span> <span class="p">{</span>
+  <span class="s2">".claude\settings.json"</span><span class="p">,</span> <span class="s2">".claude\settings.local.json"</span><span class="p">,</span> <span class="s2">".codex\hooks.json"</span><span class="p">,</span> <span class="s2">".codex\config.toml"</span><span class="p">,</span> <span class="s2">".cli-ping\config.json"</span><span class="p">,</span> <span class="s2">".cli-ping\notify.mjs"</span> <span class="p">|</span>
+    <span class="k">ForEach</span><span class="n">-Object</span> <span class="p">{</span> <span class="nv">$p</span> <span class="p">=</span> <span class="nb">Join-Path</span> <span class="nv">$HOME</span> <span class="nv">$_</span><span class="p">;</span> <span class="s2">"$_ "</span> <span class="p">+</span> <span class="p">$(</span><span class="k">if</span> <span class="p">(</span><span class="nb">Test-Path</span> <span class="nv">$p</span><span class="p">)</span> <span class="p">{</span> <span class="p">(</span><span class="nb">Get-FileHash</span> <span class="nv">$p</span><span class="p">).</span><span class="n">Hash</span> <span class="p">}</span> <span class="k">else</span> <span class="p">{</span> <span class="s2">"absent"</span> <span class="p">})</span> <span class="p">}</span>
+<span class="p">}</span>
+<span class="nv">$before</span> <span class="p">=</span> <span class="nb">Get-RealHashes</span>
+<span class="nv">$env:CLIPING_REPO</span> <span class="p">=</span> <span class="p">(</span><span class="nb">Get-Location</span><span class="p">).</span><span class="n">Path</span>
+<span class="n">pwsh</span> <span class="n">-NoProfile</span>
+</code></pre></div>
+<p><strong>2. Isolate (child shell).</strong> Do not continue if any line fails.</p>
+<div class="highlight"><pre><span></span><code><span class="nv">$q</span> <span class="p">=</span> <span class="nb">Join-Path</span> <span class="nv">$env:TEMP</span> <span class="p">(</span><span class="s2">"cli-ping-manual-"</span> <span class="p">+</span> <span class="no">[guid]</span><span class="p">::</span><span class="n">NewGuid</span><span class="p">().</span><span class="n">ToString</span><span class="p">(</span><span class="s2">"N"</span><span class="p">).</span><span class="n">Substring</span><span class="p">(</span><span class="n">0</span><span class="p">,</span> <span class="n">8</span><span class="p">))</span>
+<span class="nb">New-Item</span> <span class="n">-ItemType</span> <span class="n">Directory</span> <span class="s2">"$q\home"</span><span class="p">,</span> <span class="s2">"$q\work"</span><span class="p">,</span> <span class="s2">"$q\claude"</span><span class="p">,</span> <span class="s2">"$q\codex"</span> <span class="p">|</span> <span class="nb">Out-Null</span>
+<span class="nv">$env:HOME</span> <span class="p">=</span> <span class="s2">"$q\home"</span><span class="p">;</span> <span class="nv">$env:USERPROFILE</span> <span class="p">=</span> <span class="s2">"$q\home"</span>
+<span class="nv">$env:APPDATA</span> <span class="p">=</span> <span class="s2">"$q\home\AppData\Roaming"</span><span class="p">;</span> <span class="nv">$env:LOCALAPPDATA</span> <span class="p">=</span> <span class="s2">"$q\home\AppData\Local"</span>
+<span class="nv">$env:CLAUDE_CONFIG_DIR</span> <span class="p">=</span> <span class="s2">"$q\claude"</span><span class="p">;</span> <span class="nv">$env:CODEX_HOME</span> <span class="p">=</span> <span class="s2">"$q\codex"</span>
+<span class="nb">Remove-Item</span> <span class="n">Env</span><span class="p">:</span><span class="n">CLI_PING_HOME</span><span class="p">,</span> <span class="n">Env</span><span class="p">:</span><span class="n">CLI_PING_TOKEN</span><span class="p">,</span> <span class="n">Env</span><span class="p">:</span><span class="n">XDG_CONFIG_HOME</span> <span class="n">-ErrorAction</span> <span class="n">SilentlyContinue</span>
+<span class="nv">$topic</span> <span class="p">=</span> <span class="s2">"cli-ping-"</span> <span class="p">+</span> <span class="no">[guid]</span><span class="p">::</span><span class="n">NewGuid</span><span class="p">().</span><span class="n">ToString</span><span class="p">(</span><span class="s2">"N"</span><span class="p">)</span>
+<span class="nv">$cli</span> <span class="p">=</span> <span class="s2">"$env:CLIPING_REPO\bin\cli-ping.mjs"</span>
+<span class="n">node</span> <span class="nv">$cli</span> <span class="p">-</span><span class="n">-yes</span> <span class="p">-</span><span class="n">-agents</span> <span class="n">claude</span><span class="p">,</span><span class="n">codex</span> <span class="p">-</span><span class="n">-server</span> <span class="n">https</span><span class="p">://</span><span class="n">ntfy</span><span class="p">.</span><span class="n">sh</span> <span class="p">-</span><span class="n">-topic</span> <span class="nv">$topic</span> <span class="p">-</span><span class="n">-min-seconds</span> <span class="n">0</span>
+<span class="s2">"Subscribe your phone to: $topic"</span>
+<span class="nb">Set-Location</span> <span class="s2">"$q\work"</span>
+</code></pre></div>
+<p><strong>3. Claude Code.</strong> Run <code>claude</code> and log in when asked.</p>
+<ul>
+<li>Ask "Reply with the word ok." Expect <strong>Task finished</strong>.</li>
+<li>Ask "Run the shell command: echo hi". Expect <strong>Needs your input</strong> at the permission prompt.</li>
+</ul>
+<p><strong>4. Codex (IR-19).</strong> Run <code>codex</code> and log in when asked.</p>
+<ul>
+<li>Before trusting anything, ask "Reply with the word ok." Record whether a notification arrives (expected: none).</li>
+<li>Run <code>/hooks</code>. Record whether the three cli-ping hooks show as untrusted, then trust them.</li>
+<li>Ask again. Expect <strong>Task finished</strong>. Ask it to run <code>echo hi</code>. Expect <strong>Needs your input</strong>.</li>
+</ul>
+<p><strong>5. Phone delivery.</strong> Install the ntfy app (Google Play, F-Droid or App Store) and subscribe to <code>$topic</code>. Lock the phone, then run <code>node $cli notify --event done</code> and <code>node $cli notify --event input</code>. Record both arrivals and the delay.</p>
+<p><strong>6. Self-hosted server</strong> (optional; plain HTTP without access control, for your LAN only):</p>
+<div class="highlight"><pre><span></span><code><span class="nv">$ip</span> <span class="p">=</span> <span class="s2">"&lt;your PC's LAN IPv4&gt;"</span>
+<span class="n">docker</span> <span class="n">run</span> <span class="n">-d</span> <span class="p">-</span><span class="n">-rm</span> <span class="p">-</span><span class="n">-name</span> <span class="n">cli-ping-manual</span> <span class="n">-p</span> <span class="s2">"${ip}:8095:80"</span> <span class="n">binwiederhier</span><span class="p">/</span><span class="n">ntfy</span><span class="p">:</span><span class="n">v2</span><span class="p">.</span><span class="n">38</span><span class="p">.</span><span class="n">4</span><span class="nv">@sha256</span><span class="p">:</span><span class="n">921f9adcb8687d2e72904519b572f7dafdcba51fc37984d0df5466c88ec15559</span> <span class="n">serve</span>
+<span class="n">node</span> <span class="nv">$cli</span> <span class="p">-</span><span class="n">-yes</span> <span class="p">-</span><span class="n">-agents</span> <span class="n">claude</span> <span class="p">-</span><span class="n">-server</span> <span class="s2">"http://${ip}:8095"</span> <span class="p">-</span><span class="n">-topic</span> <span class="nv">$topic</span> <span class="p">-</span><span class="n">-min-seconds</span> <span class="n">0</span>
+<span class="n">node</span> <span class="nv">$cli</span> <span class="n">notify</span> <span class="p">-</span><span class="n">-event</span> <span class="n">done</span>   <span class="c"># subscribe the phone to http://&lt;ip&gt;:8095/&lt;topic&gt; first</span>
+<span class="n">docker</span> <span class="n">stop</span> <span class="n">cli-ping-manual</span>
+</code></pre></div>
+<p>An iPhone gets instant delivery from a self-hosted server only with the ntfy.sh relay (<code>upstream-base-url</code>), so expect delay there.</p>
+<p><strong>7. Clean up and verify.</strong> The temporary folder holds the Claude and Codex logins from this test, so delete it.</p>
+<div class="highlight"><pre><span></span><code><span class="n">exit</span>                                  <span class="c"># leaves the child shell</span>
+<span class="nb">Remove-Item</span> <span class="p">(</span><span class="nb">Join-Path</span> <span class="nv">$env:TEMP</span> <span class="s2">"cli-ping-manual-*"</span><span class="p">)</span> <span class="n">-Recurse</span> <span class="n">-Force</span>
+<span class="nb">Compare-Object</span> <span class="nv">$before</span> <span class="p">(</span><span class="nb">Get-RealHashes</span><span class="p">)</span>   <span class="c"># no output = your real files are unchanged</span>
+</code></pre></div>
+<p>Report the exact notification titles and bodies. Nothing here is LIVE PASS until you do. Physical delivery is <strong>not verified</strong> until you confirm receipt.</p>
+<h3 id="43-the-five-agents-that-are-not-installed">4.3 The five agents that are not installed<a class="headerlink" href="#43-the-five-agents-that-are-not-installed" title="Permanent link">&para;</a></h3>
+<p>None was installed. Package names and endpoint settings come from vendor documentation; none was run.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Agent</th>
+<th style="text-align: left;">Install</th>
+<th style="text-align: left;">Authentication</th>
+<th style="text-align: left;">Local stub instead of a paid model?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Pi</td>
+<td style="text-align: left;"><code>npm i -g @earendil-works/pi-coding-agent</code></td>
+<td style="text-align: left;">none for a local provider</td>
+<td style="text-align: left;"><strong>Yes, expected</strong>: <code>models.json</code> with <code>"api": "openai-completions"</code> and a local <code>baseUrl</code>, under <code>PI_CODING_AGENT_DIR</code>. Best next candidate.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Gemini CLI</td>
+<td style="text-align: left;"><code>npm i -g @google/gemini-cli</code></td>
+<td style="text-align: left;"><code>GEMINI_API_KEY</code> or Google login</td>
+<td style="text-align: left;">Possible: <code>GOOGLE_GEMINI_BASE_URL</code> may be <code>http://127.0.0.1</code> with API-key authentication. Needs a stub that speaks the Gemini API, which does not exist here.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Copilot CLI</td>
+<td style="text-align: left;"><code>npm i -g @github/copilot</code></td>
+<td style="text-align: left;">GitHub token with Copilot access</td>
+<td style="text-align: left;">Possible: <code>COPILOT_PROVIDER_TYPE=openai</code> and <code>COPILOT_PROVIDER_BASE_URL</code>. Whether GitHub sign-in is still needed was not verified.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cursor CLI</td>
+<td style="text-align: left;">installer from cursor.com</td>
+<td style="text-align: left;">Cursor account</td>
+<td style="text-align: left;">Not verified; plan for a real account.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Qoder CLI</td>
+<td style="text-align: left;">installer from qoder.com</td>
+<td style="text-align: left;">Qoder account</td>
+<td style="text-align: left;">Not verified; plan for a real account.</td>
+</tr>
+</tbody>
+</table>
+</details>
+<h2 id="5-phase-3-security-assessment">5. Phase 3: security assessment<a class="headerlink" href="#5-phase-3-security-assessment" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Security checks, findings, triage, and caveats</summary>
+<h3 id="51-scanners">5.1 Scanners<a class="headerlink" href="#51-scanners" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Tool</th>
+<th style="text-align: left;">Scope</th>
+<th style="text-align: left;">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Semgrep 1.187.0 (the CI image and rules: <code>p/javascript</code>, <code>p/nodejs</code>, <code>p/secrets</code>, <code>p/github-actions</code>)</td>
+<td style="text-align: left;">Candidate tree, excluding the reviewer's private folder</td>
+<td style="text-align: left;"><strong>0 findings</strong> (116 rules, 75 files); one parser warning on <code>.github/ISSUE_TEMPLATE/agent_compat.yml</code> (not code)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Trivy 0.76.2 fs (vuln, secret, misconfig; MEDIUM+)</td>
+<td style="text-align: left;">Same tree</td>
+<td style="text-align: left;"><strong>0 findings</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Trivy image, pinned digest, linux/amd64 and linux/arm64</td>
+<td style="text-align: left;">Alpine 3.25.0 and <code>usr/bin/ntfy</code></td>
+<td style="text-align: left;"><strong>0 HIGH/CRITICAL</strong>; <strong>8 UNKNOWN-severity</strong> findings (6 CVEs, listed below)</td>
+</tr>
+<tr>
+<td style="text-align: left;">CodeQL (CI, PR #6 merge ref)</td>
+<td style="text-align: left;">Repository</td>
+<td style="text-align: left;">6 open alerts at <code>65ca638</code> (#1–#5, #8; §10). #9 to #12 are closed</td>
+</tr>
+<tr>
+<td style="text-align: left;">GitHub secret scanning</td>
+<td style="text-align: left;">Repository</td>
+<td style="text-align: left;">1 open alert (classified below)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dependabot</td>
+<td style="text-align: left;">Repository</td>
+<td style="text-align: left;">0 open alerts (no dependencies)</td>
+</tr>
+<tr>
+<td style="text-align: left;">OpenSSF Scorecard</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><strong>BLOCKED</strong>: the public API returns 404 because the repo has never been scored. <code>scorecard.yml</code> runs on <code>main</code> after merge. Running it locally would mean handing your GitHub token to the tool, which was not done.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="52-findings-and-dispositions">5.2 Findings and dispositions<a class="headerlink" href="#52-findings-and-dispositions" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">ID</th>
+<th style="text-align: left;">Finding</th>
+<th style="text-align: left;">Disposition</th>
+<th style="text-align: left;">Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">S-1</td>
+<td style="text-align: left;">CVE-2026-97044, -97047, -97048, -97049, -97050, -97053 (UNKNOWN severity) in the ntfy binary: Go stdlib 1.27.4 (fixed 1.27.5) and <code>golang.org/x/net</code> 0.63.0 (fixed 0.64.0). These are resource exhaustion in IDNA, media-type and multipart parsing and JSON errors, plus an HTTPS-proxy HTTP/2 issue.</td>
+<td style="text-align: left;"><strong>Accepted residual risk, requires owner approval</strong></td>
+<td style="text-align: left;">No fixed ntfy build exists yet: v2.38.4 is the newest tag, and <code>latest</code> has the same digest as of 2026-12-10. The server binds to loopback by default, and LAN exposure is opt-in. Re-pin when ntfy ships a rebuilt binary. The earlier claim "0 HIGH/CRITICAL" is correct but incomplete: it does not mean "no known vulnerabilities".</td>
+</tr>
+<tr>
+<td style="text-align: left;">S-2</td>
+<td style="text-align: left;">CodeQL <code>js/file-access-to-http</code> ×5: <code>notify-runtime.mjs:583-586</code> and <code>commands.mjs:174-175</code></td>
+<td style="text-align: left;"><strong>Not applicable (intended behaviour, mitigated)</strong></td>
+<td style="text-align: left;">Sending to the endpoint in the user's own private config file is the product's function. The config is written with an owner-only ACL or mode. Endpoints with a query string or a fragment are rejected, and a token is never sent to a different server.</td>
+</tr>
+<tr>
+<td style="text-align: left;">S-3</td>
+<td style="text-align: left;">CodeQL <code>js/bad-code-sanitization</code>: <code>test/opencode.test.mjs:19</code></td>
+<td style="text-align: left;"><strong>False positive</strong></td>
+<td style="text-align: left;">Test-only code. The interpolated key is limited to <code>[A-Za-z0-9_]</code> (<code>\W</code> is replaced) and passed through <code>JSON.stringify</code>. It is not in the npm package.</td>
+</tr>
+<tr>
+<td style="text-align: left;">S-4</td>
+<td style="text-align: left;">Secret scanning alert #1 ("Google API Key"): <code>test/security.test.mjs</code></td>
+<td style="text-align: left;"><strong>False positive (test fixture)</strong></td>
+<td style="text-align: left;">A synthetic value: <code>AIzaSyA</code>, then the digits <code>1234567890</code> and an alphabet run, in a list of fake redaction samples. <code>test/</code> is not published. The owner should dismiss it as "used in tests".</td>
+</tr>
+<tr>
+<td style="text-align: left;">S-5</td>
+<td style="text-align: left;"><code>npm</code> environment <code>can_admins_bypass: true</code></td>
+<td style="text-align: left;"><strong>Accepted residual risk, requires owner approval</strong></td>
+<td style="text-align: left;">An admin can deploy without the reviewer gate. It is acceptable for a sole maintainer; turn it off for defence in depth.</td>
+</tr>
+<tr>
+<td style="text-align: left;">S-6</td>
+<td style="text-align: left;">No tag ruleset, so <code>v*</code> tags can be moved or deleted</td>
+<td style="text-align: left;"><strong>Mitigated</strong></td>
+<td style="text-align: left;">The publish job re-checks that the tag still points at the verified commit (rehearsed below). A tag ruleset is still recommended.</td>
+</tr>
+<tr>
+<td style="text-align: left;">S-7</td>
+<td style="text-align: left;">The <code>main</code> ruleset has no required status checks</td>
+<td style="text-align: left;"><strong>Unresolved (owner setting)</strong></td>
+<td style="text-align: left;">It has deletion, non-fast-forward and pull-request rules, but CI is not required before merge. Add the CI checks as required.</td>
+</tr>
+<tr>
+<td style="text-align: left;">S-8</td>
+<td style="text-align: left;">Actions allows all actions and does not require SHA pinning</td>
+<td style="text-align: left;"><strong>Mitigated</strong></td>
+<td style="text-align: left;">Every <code>uses:</code> in the five workflows is pinned to a full SHA (verified). Enable "require SHA pinning" and an allow-list to enforce it.</td>
+</tr>
+<tr>
+<td style="text-align: left;">S-9</td>
+<td style="text-align: left;">The owner's running 1.x <code>cli-ping-ntfy</code> container uses <code>binwiederhier/ntfy</code> v2.38.3 (<code>latest</code> when it was created) on <code>0.0.0.0:8085</code></td>
+<td style="text-align: left;"><strong>Owner action</strong></td>
+<td style="text-align: left;">This is the image with the 7 HIGH findings. Recreate it with 2.0 setup, after removing the 1.x container (CHANGELOG upgrade note).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="53-settings-verified-read-only-gh-api">5.3 Settings verified read-only (<code>gh api</code>)<a class="headerlink" href="#53-settings-verified-read-only-gh-api" title="Permanent link">&para;</a></h3>
+<p>Each item is ✓ if configured as expected, ✗ if not:</p>
+<ul>
+<li>✓ Dependabot alerts and security updates, secret scanning, push protection, and private vulnerability reporting are enabled.</li>
+<li>✓ Default workflow token is <code>read</code>, and workflows cannot approve PRs.</li>
+<li>✓ The <code>npm</code> environment requires the reviewer <code>Yash19815</code>, allows self-review, and deploys only from tags matching <code>v*.*.*</code>. Admins can bypass it (S-5).</li>
+<li>✓ The "Protect main" ruleset is active, with deletion, non-fast-forward and pull-request rules (0 approvals; review threads must be resolved). There are no required checks (S-7).</li>
+<li>✗ No tag ruleset exists, and the branch-protection API reports <code>main</code> as unprotected; the ruleset applies instead.</li>
+<li>npm: <code>cli-ping</code> already exists with versions 0.0.0-stage, 1.0.0–1.0.3 (<code>latest</code> 1.0.3). <strong>1.1.0, listed in the CHANGELOG, was never published.</strong></li>
+<li>The trusted publisher cannot be read with the npm CLI; check it on npmjs.com. <strong>IR-17 is not externally verified until the first trusted publication succeeds.</strong></li>
+</ul>
+<h3 id="54-workflow-permissions-and-pinning">5.4 Workflow permissions and pinning<a class="headerlink" href="#54-workflow-permissions-and-pinning" title="Permanent link">&para;</a></h3>
+<p>All workflows start with <code>contents: read</code> (Scorecard: <code>read-all</code>). Write scopes are job-level only:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Workflow</th>
+<th style="text-align: left;">Job</th>
+<th style="text-align: left;">Write scopes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">CodeQL, Semgrep, Trivy, Scorecard</td>
+<td style="text-align: left;">analysis jobs</td>
+<td style="text-align: left;"><code>security-events: write</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">Scorecard</td>
+<td style="text-align: left;">analysis</td>
+<td style="text-align: left;"><code>id-token: write</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">release</td>
+<td style="text-align: left;"><code>publish</code></td>
+<td style="text-align: left;"><code>id-token: write</code> (with <code>contents: read</code>), environment <code>npm</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">release</td>
+<td style="text-align: left;"><code>github-release</code></td>
+<td style="text-align: left;"><code>contents: write</code></td>
+</tr>
+</tbody>
+</table>
+<p>Every third-party action is pinned to a commit SHA. The Semgrep container and the ntfy image are pinned by digest.</p>
+</details>
+<h2 id="6-release-rehearsal-non-publishing">6. Release rehearsal (non-publishing)<a class="headerlink" href="#6-release-rehearsal-non-publishing" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Full explanation and supporting context</summary>
+<p><code>scripts/qualify/release-rehearsal.mjs</code>: <strong>24/24 PASS</strong>. It uses disposable fixtures, a local bare Git origin, and read-only <code>npm view</code>.</p>
+<ul>
+<li><strong>SemVer and changelog</strong></li>
+<li>The real tree is refused while the CHANGELOG marks 2.0.0 "Unreleased".</li>
+<li>A dated stable release passes and gets dist-tag <code>latest</code>. <code>v2.1.0-rc.1</code> gets <code>next</code>.</li>
+<li>9/9 malformed or mismatched tags are refused (<code>2.0.0</code>, <code>v2.0</code>, <code>v02.0.0</code>, <code>v2.0.0+build.1</code>, <code>v2.0.0-</code>, <code>v2.0.0-rc.01</code>, <code>v1.9.9</code>, a trailing space, <code>refs/tags/…</code>).</li>
+<li>An empty section is refused. Release notes come from the section.</li>
+<li><strong>Ancestry</strong>: the workflow's exact <code>merge-base --is-ancestor</code> check accepts a commit on <code>main</code> and refuses one on a side branch.</li>
+<li><strong>Tags</strong>: lightweight and annotated tags resolve to the verified commit. A force-moved tag and a deleted tag are both detected by the workflow's exact <code>ls-remote</code> pipeline.</li>
+<li><strong>Artifact</strong></li>
+<li>One tarball: 26 files, 56.8 kB, 179.9 kB unpacked.</li>
+<li>The sha256 and sha512 integrity outputs match its bytes, and a single changed byte fails the check.</li>
+<li>Contents are <code>bin/</code>, <code>src/</code>, README, LICENSE, CHANGELOG (added by npm) and <code>package.json</code>: no tests, scripts, docs or dot-files. Zero dependencies, and <code>check:package</code> passes.</li>
+<li><strong>Install</strong>: the actual tarball installs into an isolated prefix with nothing else pulled in. <code>--version</code> and <code>--help</code> run and write nothing to the isolated home.</li>
+<li><strong>Registry state</strong></li>
+<li><code>cli-ping@2.0.0</code> is absent, so it would be published.</li>
+<li>An existing version (1.0.3) with different contents is refused.</li>
+<li>Re-running for the identical tarball is a no-op.</li>
+<li>An unreachable registry fails closed.</li>
+</ul>
+<p>Defect found and fixed (<code>ec920ad</code>):</p>
+<ul>
+<li><strong>F-Q8 npm 12 output formats.</strong> <code>npm pack --json</code> became an object keyed by package name, and <code>npm view --json</code> wraps values in an array. Under npm 12:</li>
+<li>the verify job's <code>pack-outputs</code> step crashed;</li>
+<li><code>state</code> called an identical published tarball "different", so a re-run after a successful publish was refused.</li>
+</ul>
+<p>CI uses Node 24 with npm 11, so the problem was latent.</p>
+<p>Still to do by the owner before the first release: set the 2.0.0 date in the CHANGELOG, then do the real tagged release with environment approval. That is the only path that exercises OIDC publishing and provenance.</p>
+</details>
+<h2 id="7-defect-found-from-the-owners-own-run">7. Defect found from the owner's own run<a class="headerlink" href="#7-defect-found-from-the-owners-own-run" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>F-Q4 Ctrl+C at a setup prompt did not cancel</strong> (<code>48be034</code>).</li>
+<li>Cause: <code>promptLine</code> caught the readline abort and returned the default, so setup carried on and wrote hooks and config. The <code>ABORTED</code> handler in <code>bin/cli-ping.mjs</code> was unreachable.</li>
+<li>Effect: on 2026-12-10, this partly rewrote the owner's real Claude and Codex hooks. <code>npm</code> then ended the process mid-write, leaving a 0-byte <code>.codex/.config.toml.cli-ping.bak.&lt;pid&gt;.&lt;id&gt;.tmp</code> and its <code>.acl</code>.</li>
+<li>Fix: Ctrl+C now throws <code>ABORTED</code>, so the command exits 130. Every prompt runs before the first write.</li>
+<li>Test: <code>test/ui.test.mjs</code>.</li>
+</ul>
+<h2 id="8-measurements">8. Measurements<a class="headerlink" href="#8-measurements" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Complete results and supporting evidence</summary>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Start (<code>df615b5</code>)</th>
+<th style="text-align: left;">End</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Tests</td>
+<td style="text-align: left;">166 (164 pass, 2 skip)</td>
+<td style="text-align: left;">172 (170 pass, 2 skip, 0 fail)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Coverage, lines / branches / functions</td>
+<td style="text-align: left;">97.29 / 87.93 / 98.43 %</td>
+<td style="text-align: left;">97.61 / 88.23 / 98.45 %</td>
+</tr>
+<tr>
+<td style="text-align: left;">Package</td>
+<td style="text-align: left;">26 files, 55.0 kB, 174.3 kB unpacked</td>
+<td style="text-align: left;">26 files, 56.2 kB, 177.6 kB unpacked (npm 12 rounding)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dependencies</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>npm run bench</code> (median of 25, ms)</td>
+<td style="text-align: left;">version 81–90, help 86–172, hook start 99–107, done 120–147, refused 104–126</td>
+<td style="text-align: left;">version 66–69, help 68–69, hook start 71–72, done 108–109, refused 100–127</td>
+</tr>
+</tbody>
+</table>
+<p>The baseline and the candidate were benchmarked alternately on the same machine. The differences are within run-to-run noise, and the notification hot path was not changed.</p>
+<p>Update 2026-12-11 (code <code>e32d494</code>, with contributor PR #7): 183 tests (181 pass, 2 skip, 0 fail); coverage 97.37 % lines, 88.16 % branches, 97.85 % functions; package 26 files, 57.9 kB packed, 182.7 kB unpacked, 0 dependencies; release rehearsal 24/24. Coverage is slightly below the 12-10 figures; the gates are 90 % and 85 %. Docker qualification was not repeated: no Docker code changed. The benchmark was not repeated: the hook path for the other agents is unchanged.</p>
+</details>
+<h2 id="9-remaining-blockers-and-owner-actions">9. Remaining blockers and owner actions<a class="headerlink" href="#9-remaining-blockers-and-owner-actions" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Full explanation and supporting context</summary>
+<ol>
+<li>Run the manual Claude Code and Codex live tests (§4.2) and the phone-delivery test (§4.3), and report the results.</li>
+<li>Authorise installing, or install yourself, Gemini, Copilot, Cursor, Qoder and Pi, for live runs. Until then they stay BLOCKED (Issue #1, Issue #3).</li>
+<li>Re-run setup after updating, so an installed OpenCode plugin gets the R-1 fix.</li>
+<li>Approve S-1 (re-pin when ntfy rebuilds), and consider S-5, S-6, S-7 and S-8 (repository settings).</li>
+<li>Dismiss secret-scanning alert #1 and CodeQL S-2 and S-3 with the reasons above.</li>
+<li>Your real profile:</li>
+<li>Re-run <code>npm run start</code> to completion, or remove cli-ping's hooks with <code>node bin/cli-ping.mjs --uninstall</code>. The pre-setup files are kept as <code>.cli-ping.bak</code>.</li>
+<li>Delete the two leftover <code>.codex/.config.toml.cli-ping.bak.*.tmp*</code> files.</li>
+<li>Remove the 1.x container before using Docker setup.</li>
+<li>(Superseded: PR #7 was merged into this branch as <code>fe726f8</code> and its tests pass with these changes.) Contributor PR #7 (Issue #4) targets this branch and changes some of the same files (<code>src/adapters/opencode.mjs</code>, <code>docs/AGENT_COMPATIBILITY.md</code>, <code>src/adapters/README.md</code>, <code>CHANGELOG.md</code>). It was not reviewed or merged here. It will probably need a rebase.</li>
+<li>Set the release date, tag, and approve the <code>npm</code> environment. IR-17 stays open until the trusted publication succeeds.</li>
+<li>Independent requalification (Codex) of the final candidate.</li>
+</ol>
+</details>
+<h2 id="10-owner-runbook-nothing-here-was-executed">10. Owner runbook (nothing here was executed)<a class="headerlink" href="#10-owner-runbook-nothing-here-was-executed" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Unexecuted owner commands and rollback instructions</summary>
+<p>PowerShell 7. Settings were read on 2026-12-11; re-read before changing anything.</p>
+<h3 id="s-1-ntfy-image-cves-rechecked">S-1: ntfy image CVEs (rechecked)<a class="headerlink" href="#s-1-ntfy-image-cves-rechecked" title="Permanent link">&para;</a></h3>
+<p>The newest upstream release is still v2.38.4, and <code>latest</code>, <code>v2</code> and <code>v2.38</code> point to the pinned digest. No fixed image exists. <strong>The risk is not accepted until you accept it</strong>: either accept it (loopback by default) or hold the release. Recheck with <code>gh api repos/binwiederhier/ntfy/releases/latest --jq .tag_name</code>.</p>
+<h3 id="s-2-s-3-s-4-alerts-verified-against-source-none-dismissed">S-2, S-3, S-4: alerts (verified against source; none dismissed)<a class="headerlink" href="#s-2-s-3-s-4-alerts-verified-against-source-none-dismissed" title="Permanent link">&para;</a></h3>
+<ul>
+<li>CodeQL #1–#5 <code>js/file-access-to-http</code> (<code>commands.mjs:174-175</code>, <code>notify-runtime.mjs:583-586</code>): the request goes to the endpoint in the user's own config. Intended behaviour.</li>
+<li>CodeQL #8 <code>js/bad-code-sanitization</code> (<code>test/opencode.test.mjs</code>): test-only; the interpolated key is <code>\W</code>-sanitised and <code>JSON.stringify</code>-quoted. False positive.</li>
+<li>CodeQL #9 <code>js/shell-command-injection-from-environment</code> (<code>scripts/qualify/release-rehearsal.mjs</code>): <strong>real</strong> (a path with shell characters would be parsed by the Windows shell). Fixed by running npm without a shell.</li>
+<li>Secret scanning #1 (<code>test/security.test.mjs</code>): synthetic. It is a 39-character value made of the <code>AIza</code> prefix, the digits 1234567890 and an alphabet run.</li>
+</ul>
+<h3 id="s-5-administrator-bypass-of-the-npm-environment">S-5: administrator bypass of the <code>npm</code> environment<a class="headerlink" href="#s-5-administrator-bypass-of-the-npm-environment" title="Permanent link">&para;</a></h3>
+<p>Repository → Settings → Environments → <code>npm</code> → clear <strong>Allow administrators to bypass configured protection rules</strong>. Verify: <code>gh api repos/Yash19815/cli-ping/environments/npm --jq .can_admins_bypass</code> prints <code>false</code>.</p>
+<h3 id="s-6-protect-release-tags-no-deletion-no-move">S-6: protect release tags (no deletion, no move)<a class="headerlink" href="#s-6-protect-release-tags-no-deletion-no-move" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="sh">@'</span>
+<span class="sh">{ "name": "Protect release tags", "target": "tag", "enforcement": "active",</span>
+<span class="sh">  "conditions": { "ref_name": { "include": ["refs/tags/v*"], "exclude": [] } },</span>
+<span class="sh">  "rules": [ { "type": "deletion" }, { "type": "update" } ] }</span>
+<span class="sh">'@</span> <span class="p">|</span> <span class="n">gh</span> <span class="n">api</span> <span class="n">-X</span> <span class="n">POST</span> <span class="n">repos</span><span class="p">/</span><span class="n">Yash19815</span><span class="p">/</span><span class="n">cli-ping</span><span class="p">/</span><span class="n">rulesets</span> <span class="p">-</span><span class="n">-input</span> <span class="p">-</span>
+<span class="c"># Rollback: gh api -X DELETE repos/Yash19815/cli-ping/rulesets/&lt;id printed above&gt;</span>
+</code></pre></div>
+<h3 id="s-7-require-ci-before-merging-to-main">S-7: require CI before merging to main<a class="headerlink" href="#s-7-require-ci-before-merging-to-main" title="Permanent link">&para;</a></h3>
+<p>Adds one rule to "Protect main" (id 29082732) and keeps the existing three. The Pages jobs are left out: they are path-filtered and would block other PRs.</p>
+<div class="highlight"><pre><span></span><code><span class="nv">$u</span> <span class="p">=</span> <span class="s2">"repos/Yash19815/cli-ping/rulesets/29082732"</span>
+<span class="n">gh</span> <span class="n">api</span> <span class="nv">$u</span> <span class="p">&gt;</span> <span class="n">ruleset-main-backup</span><span class="p">.</span><span class="n">json</span>
+<span class="nv">$rs</span> <span class="p">=</span> <span class="nb">Get-Content</span> <span class="n">ruleset-main-backup</span><span class="p">.</span><span class="n">json</span> <span class="n">-Raw</span> <span class="p">|</span> <span class="nb">ConvertFrom-Json</span>
+<span class="nv">$names</span> <span class="p">=</span> <span class="p">@(</span><span class="s2">"Coverage (lines &gt;= 90 %, branches &gt;= 85 %)"</span><span class="p">,</span> <span class="s2">"Workflow lint (actionlint)"</span><span class="p">,</span>
+  <span class="s2">"Package and install from tarball (ubuntu-latest)"</span><span class="p">,</span> <span class="s2">"Package and install from tarball (windows-latest)"</span><span class="p">,</span>
+  <span class="s2">"analyze"</span><span class="p">,</span> <span class="s2">"semgrep"</span><span class="p">,</span> <span class="s2">"trivy"</span><span class="p">,</span> <span class="s2">"Trivy scan of the pinned ntfy image"</span><span class="p">)</span>
+<span class="nv">$names</span> <span class="p">+=</span> <span class="k">foreach</span> <span class="p">(</span><span class="nv">$n</span> <span class="k">in</span> <span class="n">20</span><span class="p">,</span> <span class="n">22</span><span class="p">,</span> <span class="n">24</span><span class="p">,</span> <span class="n">26</span><span class="p">)</span> <span class="p">{</span> <span class="k">foreach</span> <span class="p">(</span><span class="nv">$os</span> <span class="k">in</span> <span class="s2">"ubuntu"</span><span class="p">,</span> <span class="s2">"macos"</span><span class="p">,</span> <span class="s2">"windows"</span><span class="p">)</span> <span class="p">{</span> <span class="s2">"Node $n on $os-latest"</span> <span class="p">}</span> <span class="p">}</span>
+<span class="nv">$checks</span> <span class="p">=</span> <span class="p">@{</span> <span class="nb">type </span><span class="p">=</span> <span class="s2">"required_status_checks"</span><span class="p">;</span> <span class="n">parameters</span> <span class="p">=</span> <span class="p">@{</span> <span class="n">strict_required_status_checks_policy</span> <span class="p">=</span> <span class="nv">$false</span>
+  <span class="n">required_status_checks</span> <span class="p">=</span> <span class="p">@(</span><span class="nv">$names</span> <span class="p">|</span> <span class="k">ForEach</span><span class="n">-Object</span> <span class="p">{</span> <span class="p">@{</span> <span class="n">context</span> <span class="p">=</span> <span class="nv">$_</span><span class="p">;</span> <span class="n">integration_id</span> <span class="p">=</span> <span class="n">15368</span> <span class="p">}</span> <span class="p">})</span> <span class="p">}</span> <span class="p">}</span>
+<span class="p">@{</span> <span class="n">rules</span> <span class="p">=</span> <span class="p">@(</span><span class="nv">$rs</span><span class="p">.</span><span class="n">rules</span><span class="p">)</span> <span class="p">+</span> <span class="nv">$checks</span> <span class="p">}</span> <span class="p">|</span> <span class="nb">ConvertTo-Json</span> <span class="n">-Depth</span> <span class="n">10</span> <span class="p">|</span> <span class="n">gh</span> <span class="n">api</span> <span class="n">-X</span> <span class="n">PUT</span> <span class="nv">$u</span> <span class="p">-</span><span class="n">-input</span> <span class="p">-</span>
+<span class="c"># Rollback: @{ rules = @($rs.rules) } | ConvertTo-Json -Depth 10 | gh api -X PUT $u --input -</span>
+</code></pre></div>
+<h3 id="s-8-require-full-sha-pinning-for-actions">S-8: require full-SHA pinning for actions<a class="headerlink" href="#s-8-require-full-sha-pinning-for-actions" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">gh</span> <span class="n">api</span> <span class="n">-X</span> <span class="n">PUT</span> <span class="n">repos</span><span class="p">/</span><span class="n">Yash19815</span><span class="p">/</span><span class="n">cli-ping</span><span class="p">/</span><span class="n">actions</span><span class="p">/</span><span class="n">permissions</span> <span class="o">-F</span> <span class="n">enabled</span><span class="p">=</span><span class="n">true</span> <span class="o">-f</span> <span class="n">allowed_actions</span><span class="p">=</span><span class="n">all</span> <span class="o">-F</span> <span class="n">sha_pinning_required</span><span class="p">=</span><span class="n">true</span>
+<span class="c"># Rollback: the same command with -F sha_pinning_required=false</span>
+</code></pre></div>
+<p>All <code>uses:</code> lines are already pinned. If a run then fails on an action nested inside a third-party action, roll back.</p>
+<h3 id="npm-trusted-publisher">npm trusted publisher<a class="headerlink" href="#npm-trusted-publisher" title="Permanent link">&para;</a></h3>
+<p>It needs your npm login, so it was not read here: <code>npm trust list cli-ping</code> (or npmjs.com → <code>cli-ping</code> → Settings). Expect GitHub, <code>Yash19815/cli-ping</code>, <code>release.yml</code>, environment <code>npm</code>. It has never published.</p>
+<h3 id="s-9-move-your-ntfy-v2383-container-to-the-pinned-image-keeping-its-data">S-9: move your ntfy v2.38.3 container to the pinned image, keeping its data<a class="headerlink" href="#s-9-move-your-ntfy-v2383-container-to-the-pinned-image-keeping-its-data" title="Permanent link">&para;</a></h3>
+<p>This replaces the image only and reuses the same volume. Inventory first, and keep the old container until the phone receives a message.</p>
+<div class="highlight"><pre><span></span><code><span class="nv">$c</span> <span class="p">=</span> <span class="s2">"cli-ping-ntfy"</span><span class="p">;</span> <span class="nv">$img</span> <span class="p">=</span> <span class="s2">"binwiederhier/ntfy:v2.38.4@sha256:921f9adcb8687d2e72904519b572f7dafdcba51fc37984d0df5466c88ec15559"</span>
+<span class="n">docker</span> <span class="n">inspect</span> <span class="nv">$c</span> <span class="p">-</span><span class="n">-format</span> <span class="s1">'image={{.Config.Image}} restart={{.HostConfig.RestartPolicy.Name}} ports={{json .HostConfig.PortBindings}} mounts={{json .Mounts}} cmd={{json .Config.Cmd}}'</span>
+<span class="n">docker</span> <span class="n">inspect</span> <span class="nv">$c</span> <span class="p">-</span><span class="n">-format</span> <span class="s1">'{{range .Config.Env}}{{println .}}{{end}}'</span>   <span class="c"># may hold secrets; do not paste it anywhere</span>
+
+<span class="nv">$b</span> <span class="p">=</span> <span class="s2">"$HOME\ntfy-backup-</span><span class="p">$(</span><span class="nb">Get-Date</span> <span class="o">-f</span> <span class="n">yyyyMMdd-HHmm</span><span class="p">)</span><span class="s2">"</span><span class="p">;</span> <span class="nb">New-Item</span> <span class="n">-ItemType</span> <span class="n">Directory</span> <span class="nv">$b</span> <span class="p">|</span> <span class="nb">Out-Null</span>
+<span class="n">docker</span> <span class="n">inspect</span> <span class="nv">$c</span> <span class="p">&gt;</span> <span class="s2">"$b\inspect.json"</span>
+<span class="n">docker</span> <span class="n">stop</span> <span class="nv">$c</span>
+<span class="n">docker</span> <span class="n">run</span> <span class="p">-</span><span class="n">-rm</span> <span class="p">-</span><span class="n">-entrypoint</span> <span class="n">sh</span> <span class="n">-v</span> <span class="n">cli-ping-ntfy-cache</span><span class="p">:/</span><span class="n">data</span><span class="p">:</span><span class="n">ro</span> <span class="n">-v</span> <span class="s2">"${b}:/backup"</span> <span class="nv">$img</span> <span class="n">-c</span> <span class="s2">"tar czf /backup/cache.tgz -C /data ."</span>
+<span class="nb">Get-Item</span> <span class="s2">"$b\cache.tgz"</span>        <span class="c"># must exist before you continue</span>
+</code></pre></div>
+<p>Replace it only after filling in the four values from the inventory. Add one <code>-e</code> or <code>-v</code> for every other environment setting and mount listed there.</p>
+<div class="highlight"><pre><span></span><code><span class="nv">$restart</span> <span class="p">=</span> <span class="s2">"unless-stopped"</span><span class="p">;</span> <span class="nv">$publish</span> <span class="p">=</span> <span class="s2">"&lt;hostip:hostport:80&gt;"</span><span class="p">;</span> <span class="nv">$dest</span> <span class="p">=</span> <span class="s2">"&lt;cache mount destination&gt;"</span><span class="p">;</span> <span class="nv">$port</span> <span class="p">=</span> <span class="s2">"&lt;hostport&gt;"</span>
+<span class="k">if</span> <span class="p">(</span><span class="s2">"$publish$dest$port"</span> <span class="o">-match</span> <span class="s2">"&lt;"</span><span class="p">)</span> <span class="p">{</span> <span class="k">throw</span> <span class="s2">"Fill in the values first."</span> <span class="p">}</span>
+<span class="n">docker</span> <span class="n">rename</span> <span class="nv">$c</span> <span class="s2">"$c-v1"</span>
+<span class="n">docker</span> <span class="n">run</span> <span class="n">-d</span> <span class="p">-</span><span class="n">-name</span> <span class="nv">$c</span> <span class="p">-</span><span class="n">-restart</span> <span class="nv">$restart</span> <span class="n">-p</span> <span class="nv">$publish</span> <span class="n">-v</span> <span class="s2">"cli-ping-ntfy-cache:${dest}"</span> <span class="nv">$img</span> <span class="n">serve</span>
+<span class="n">curl</span><span class="p">.</span><span class="n">exe</span> <span class="n">-fsS</span> <span class="s2">"http://127.0.0.1:${port}/v1/health"</span>
+
+<span class="c"># Rollback: docker rm -f $c; docker rename "$c-v1" $c; docker start $c</span>
+<span class="c"># Only after the phone receives a message: docker rm "$c-v1"</span>
+</code></pre></div>
+<p><code>cli-ping</code> 2.0 will still refuse to manage this container (no label). Use it as an existing server (<code>--server</code>). To let 2.0 manage one instead, you must remove both the 1.x container and its volume after the backup.</p>
+<h3 id="your-partly-modified-agent-configuration">Your partly modified agent configuration<a class="headerlink" href="#your-partly-modified-agent-configuration" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="nb">Get-ChildItem</span> <span class="s2">"$HOME\.claude"</span><span class="p">,</span> <span class="s2">"$HOME\.codex"</span> <span class="n">-Force</span> <span class="n">-Filter</span> <span class="s2">"*cli-ping*"</span> <span class="p">|</span> <span class="nb">Select-Object</span> <span class="n">FullName</span><span class="p">,</span> <span class="n">Length</span><span class="p">,</span> <span class="n">LastWriteTime</span>
+<span class="nv">$b</span> <span class="p">=</span> <span class="s2">"$HOME\cli-ping-recovery-</span><span class="p">$(</span><span class="nb">Get-Date</span> <span class="o">-f</span> <span class="n">yyyyMMdd-HHmm</span><span class="p">)</span><span class="s2">"</span><span class="p">;</span> <span class="nb">New-Item</span> <span class="n">-ItemType</span> <span class="n">Directory</span> <span class="nv">$b</span> <span class="p">|</span> <span class="nb">Out-Null</span>
+<span class="k">foreach</span> <span class="p">(</span><span class="nv">$f</span> <span class="k">in</span> <span class="s2">".claude\settings.json"</span><span class="p">,</span> <span class="s2">".codex\hooks.json"</span><span class="p">,</span> <span class="s2">".codex\config.toml"</span><span class="p">,</span> <span class="s2">".cli-ping\config.json"</span><span class="p">)</span> <span class="p">{</span>
+  <span class="k">if</span> <span class="p">(</span><span class="nb">Test-Path</span> <span class="s2">"$HOME\$f"</span><span class="p">)</span> <span class="p">{</span> <span class="nb">Copy-Item</span> <span class="s2">"$HOME\$f"</span> <span class="p">(</span><span class="nb">Join-Path</span> <span class="nv">$b</span> <span class="p">(</span><span class="nv">$f</span> <span class="o">-replace</span> <span class="s1">'\\'</span><span class="p">,</span> <span class="s1">'_'</span><span class="p">))</span> <span class="p">}</span>
+<span class="p">}</span>
+<span class="n">git</span> <span class="nb">diff </span><span class="p">-</span><span class="n">-no-index</span> <span class="s2">"$HOME\.codex\hooks.json.cli-ping.bak"</span> <span class="s2">"$HOME\.codex\hooks.json"</span>   <span class="c"># shows your own config; do not paste it</span>
+<span class="n">node</span> <span class="n">bin</span><span class="p">/</span><span class="n">cli-ping</span><span class="p">.</span><span class="n">mjs</span> <span class="p">-</span><span class="n">-uninstall</span> <span class="p">-</span><span class="n">-dry-run</span>
+</code></pre></div>
+<p>Then choose one: finish setup (<code>npm run start</code>) or remove it (<code>node bin/cli-ping.mjs --uninstall</code>). Rollback is copying the files back from <code>$b</code>. Do not copy a <code>.cli-ping.bak</code> over a live file without reading the diff: it is only the copy from before the latest edit. Delete the two leftover <code>*.tmp*</code> files only if the listing shows they are the ones named in §7.</p>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../TARGETED_REMEDIATION/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Current remediation and limits">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Current remediation and limits
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../SECURITY_REPORT/" class="md-footer__link md-footer__link--next" aria-label="Next: Security report">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Security report
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      MIT License · cli-ping contributors
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "toc.follow", "search.highlight", "search.suggest", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
